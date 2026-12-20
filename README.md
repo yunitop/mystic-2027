@@ -12,7 +12,7 @@ A sleek, dark-gold, purely static **2027 Daily Tarot & Fortune** web app — no 
 - **2027 Zodiac Fortune** — choose your sun sign for a personalized 2027 forecast: lucky colors, lucky numbers, a 12-month energy meter with peak months, and Love / Career / Wealth advice. Add a birth year for the Chinese zodiac animal + element (Year of the Fire Goat 丁未 in 2027) and a birth-year number.
 - **5 languages** in a compact top dropdown: English (default) · 한국어 · 日本語 · 中文 · Tiếng Việt (`?lang=ko` also works).
 - **Rich SEO / AdSense-ready content** — Tarot & 2027 Zodiac Guide, 22 Major Arcana list, FAQ (with FAQPage + WebApplication JSON-LD), Open Graph image, sitemap, robots.
-- **Google AdSense** — `ca-pub-8178038610908076` meta tag + async script in `<head>`, `/ads.txt`, and a 5-language `/privacy.html`.
+- **Google AdSense** — `ca-pub-8178038610908076` meta tag + async script in `<head>`, `/ads.txt`, and a 5-language `/privacy`.
 
 ## Files
 
