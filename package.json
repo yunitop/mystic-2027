@@ -1,0 +1,9 @@
+{
+  "name": "mystic-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mystic 2027 · Daily Tarot & Fortune — static 5-language tarot & 2027 zodiac web app (no build step, zero serverless functions).",
+  "scripts": {
+    "serve": "python3 -m http.server 4173"
+  }
+}

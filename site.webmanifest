@@ -1,0 +1,12 @@
+{
+  "name": "Mystic 2027 · Daily Tarot & Fortune",
+  "short_name": "Mystic 2027",
+  "description": "Free 3-card tarot reading and 2027 zodiac fortune — lucky colors, numbers, monthly energy and advice in 5 languages.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07050f",
+  "theme_color": "#07050f",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
